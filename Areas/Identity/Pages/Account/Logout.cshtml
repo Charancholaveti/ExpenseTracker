@@ -1,0 +1,42 @@
+﻿@page
+@model LogoutModel
+@{
+    ViewData["Title"] = "Logged Out";
+}
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height:70vh;">
+    <div class="card shadow-lg border-0" style="max-width:500px; width:100%;">
+        <div class="card-body text-center p-5">
+
+            <!-- Icon -->
+            <div class="mb-4">
+                <span style="font-size:60px;">👋</span>
+            </div>
+
+            <!-- Title -->
+            <h2 class="fw-bold mb-3">You’ve Logged Out</h2>
+
+            <!-- Message -->
+            <p class="text-muted mb-4">
+                You have successfully logged out of your
+                <strong>ExpenseTracker</strong> account.
+            </p>
+
+            <!-- Actions -->
+            <div class="d-grid gap-3">
+                <a asp-area="Identity"
+                   asp-page="/Account/Login"
+                   class="btn btn-success btn-lg">
+                    🔐 Log In Again
+                </a>
+
+                <a asp-controller="Home"
+                   asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    🏠 Go to Home
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
